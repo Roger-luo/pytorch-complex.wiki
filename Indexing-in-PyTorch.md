@@ -1,0 +1,1 @@
+Indexing is implemented with `select` method 
